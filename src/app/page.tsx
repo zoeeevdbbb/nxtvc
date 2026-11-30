@@ -518,6 +518,23 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── NATIONAL SPONSOR ── */}
+      <section className="section sponsor" id="sponsor">
+        <div className="wrap">
+          <p className="group-label reveal">National sponsor</p>
+          <a
+            className="sponsor-card reveal"
+            href="https://www.goodwinlaw.com/en"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Goodwin (opens goodwinlaw.com)"
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/goodwin-logo.png" alt="Goodwin" width={345} height={291} />
+          </a>
+        </div>
+      </section>
+
       {/* ── FINAL CTA ── */}
       <section className="cta scan" id="join">
         <div className="cta-inner">
