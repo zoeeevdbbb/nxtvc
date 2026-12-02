@@ -16,6 +16,7 @@ export default function Home() {
             <a href="#what">Introduction</a>
             <a href="#who">Member Overview</a>
             <a href="#chapters">Chapters</a>
+            <a href="#partners">National Partners</a>
           </div>
           <div className="nav-cta">
             <a className="btn btn--primary" href={JOIN_URL} target="_blank" rel="noopener noreferrer">
@@ -519,33 +520,30 @@ export default function Home() {
       </section>
 
       {/* ── NATIONAL SPONSOR ── */}
-      <section className="section sponsor" id="sponsor">
-        <div className="wrap">
-          <p className="group-label reveal">National sponsor</p>
-          <a
-            className="sponsor-card reveal"
-            href="https://www.goodwinlaw.com/en"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Goodwin (opens goodwinlaw.com)"
-          >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/goodwin-logo.png" alt="Goodwin" width={345} height={291} />
-          </a>
-        </div>
-      </section>
-
-      {/* ── FINAL CTA ── */}
-      <section className="cta scan" id="join">
-        <div className="cta-inner">
-          <div className="cta-wm wm wm--light wm--shadow-coral">NXTVC</div>
-          <div className="hero-cta" style={{ justifyContent: 'center' }}>
-            <a className="btn btn--primary" href={JOIN_URL} target="_blank" rel="noopener noreferrer">
-              <span className="ic">▶</span>Request to join
+      <section className="section sponsor cta scan" id="partners">
+        <div className="wrap sponsor-inner">
+          <div className="sec-head reveal" style={{ marginBottom: 0 }}>
+            <h2 className="sec-title">National Partners</h2>
+            <p className="sec-desc">
+              NXTVC is scaling with our national sponsors: Goodwin (legal), Ravix Group (accounting
+              and bookkeeping), and more.
+            </p>
+          </div>
+          <div className="sponsor-row">
+            <a
+              className="sponsor-card reveal"
+              href="https://www.goodwinlaw.com/en"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Goodwin (opens goodwinlaw.com)"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/goodwin-logo.png" alt="Goodwin" width={345} height={291} />
             </a>
-            <a className="btn btn--ghost btn--on-plum" href="#what">
-              Learn more
-            </a>
+            <div className="sponsor-card reveal">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/ravix-logo.png" alt="Ravix Group" width={600} height={553} />
+            </div>
           </div>
         </div>
       </section>
