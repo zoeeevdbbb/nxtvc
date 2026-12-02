@@ -540,10 +540,16 @@ export default function Home() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/goodwin-logo.png" alt="Goodwin" width={345} height={291} />
             </a>
-            <div className="sponsor-card reveal">
+            <a
+              className="sponsor-card reveal"
+              href="http://www.ravixgroup.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Ravix Group (opens ravixgroup.com)"
+            >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/ravix-logo.png" alt="Ravix Group" width={600} height={553} />
-            </div>
+            </a>
           </div>
         </div>
       </section>
